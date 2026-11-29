@@ -1,0 +1,10 @@
+parameter,value,unit,note
+alpha,0.4,,指数平滑权重
+Q_sigma_a,2000,px/s^2,白加速度标准差；Q(dt) 按匀速模型生成
+R_setting_1_sigma,3,px,R = 9 I（皮卡组 1）
+R_setting_2_sigma,6,px,R = 36 I（皮卡组 2）
+P0_position_var,25,px^2,初始位置方差（5 px）
+P0_velocity_var,250000,(px/s)^2,初始速度方差（500 px/s）
+tau_association,0.5,s,关联外推的指数减速时间常数
+gate,150,px,候选框关联门限
+selected_sigma_m,3.0,px,皮卡片段选定，红车复验沿用
