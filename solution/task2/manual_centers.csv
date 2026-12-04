@@ -1,0 +1,7 @@
+case,frame,stage,manual_x_px,manual_y_px
+a,14,blackout,862,283
+a,18,blackout,845,247
+a,20,recovery,832,225
+b,12,blackout,676,262
+b,16,blackout,675,224
+b,18,recovery,675,207
